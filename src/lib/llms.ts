@@ -187,6 +187,7 @@ function footer(): string {
 - [Instagram](${SOCIAL_LINKS.instagram})
 - [Facebook](${SOCIAL_LINKS.facebook})
 - [YouTube](${SOCIAL_LINKS.youtube})
+- [X](${SOCIAL_LINKS.x})
 
 ## Service Area
 
