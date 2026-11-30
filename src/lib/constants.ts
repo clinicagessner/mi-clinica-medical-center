@@ -46,6 +46,9 @@ export const SOCIAL_LINKS = {
   facebook: "https://www.facebook.com/profile.php?id=61587230040182",
   youtube: "https://www.youtube.com/@NuevaSaludGessner",
   x: "https://x.com/ClinicaGessner",
+  tiktok: "https://www.tiktok.com/@clinicahispananuevasalud",
+  yelp: "https://www.yelp.com/biz/clinica-hispana-nueva-salud-gessner-houston-2",
+  nextdoor: "https://nextdoor.com/page/mi-clinica-medical-center-houston-tx/",
 } as const;
 
 // SERVICES - Servicios médicos de la clínica. Los textos (título visible,
