@@ -189,6 +189,7 @@ function footer(): string {
 - [YouTube](${SOCIAL_LINKS.youtube})
 - [X](${SOCIAL_LINKS.x})
 - [TikTok](${SOCIAL_LINKS.tiktok})
+- [Pinterest](${SOCIAL_LINKS.pinterest})
 - [Yelp](${SOCIAL_LINKS.yelp})
 - [Nextdoor](${SOCIAL_LINKS.nextdoor})
 

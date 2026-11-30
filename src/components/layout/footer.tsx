@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useTranslations, useLocale } from "next-intl";
-import { Phone, MapPin, Clock, InstagramLogo, FacebookLogo, YoutubeLogo, XLogo, TiktokLogo, House } from "@phosphor-icons/react/dist/ssr";
+import { Phone, MapPin, Clock, InstagramLogo, FacebookLogo, YoutubeLogo, XLogo, TiktokLogo, PinterestLogo, House } from "@phosphor-icons/react/dist/ssr";
 import { CONTACT_INFO, SITE_CONFIG, SOCIAL_LINKS, FOOTER_SERVICE_SLUGS } from "@/lib/constants";
 
 const YELP_PATH =
@@ -18,6 +18,7 @@ const SOCIAL_ITEMS = [
   { href: SOCIAL_LINKS.youtube, label: "@NuevaSaludGessner", hover: "group-hover:bg-red-600", icon: <YoutubeLogo className={ICON} weight="fill" /> },
   { href: SOCIAL_LINKS.x, label: "@ClinicaGessner", hover: "group-hover:bg-black", icon: <XLogo className={ICON} weight="bold" /> },
   { href: SOCIAL_LINKS.tiktok, label: "@clinicahispananuevasalud", hover: "group-hover:bg-black", icon: <TiktokLogo className={ICON} weight="fill" /> },
+  { href: SOCIAL_LINKS.pinterest, label: "clinicanuevasaludgessner", hover: "group-hover:bg-red-600", icon: <PinterestLogo className={ICON} weight="fill" /> },
   { href: SOCIAL_LINKS.yelp, label: "Yelp", hover: "group-hover:bg-red-700", icon: <svg viewBox="0 0 24 24" fill="currentColor" className={ICON} aria-hidden="true"><path d={YELP_PATH} /></svg> },
   { href: SOCIAL_LINKS.nextdoor, label: "Nextdoor", hover: "group-hover:bg-green-600", icon: <House className={ICON} weight="fill" /> },
 ];
