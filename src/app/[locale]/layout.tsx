@@ -136,6 +136,8 @@ export async function generateMetadata({
     },
     verification: {
       google: "0e75VFJfRJHj87jse_2qkMBJ6I78XsHEBeUHuB3yJlY",
+      // Pinterest: verificación del sitio (no quitar)
+      other: { "p:domain_verify": "0633849bb346d5b0d6cbc75e8235556e" },
     },
     category: "Medical Clinic",
   };
