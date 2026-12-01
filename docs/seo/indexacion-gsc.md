@@ -15,6 +15,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 79 — cambios del 2026-11-30 (devueltas por error de GSC el 29/11)  📨 ENVIADA 01/12/2026
 
+- [ ] https://www.clinicagessner.com/blog/glucosa-en-ayunas-como-prepararse-resultado  — cambiada 2026-12-01 (post del blog semanal)
+- [ ] https://www.clinicagessner.com/en/blog/glucosa-en-ayunas-como-prepararse-resultado  — cambiada 2026-12-01 (post del blog semanal)
 - [ ] https://www.clinicagessner.com/en  — cambiada 2026-11-30
 - [ ] https://www.clinicagessner.com/  — cambiada 2026-11-29
 
