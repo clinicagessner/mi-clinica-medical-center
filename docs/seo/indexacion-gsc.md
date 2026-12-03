@@ -12,18 +12,18 @@ Propiedad: `https://www.clinicagessner.com/`, cuenta **miclinicamedicalcenter@gm
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 79 — cambios del 2026-11-30 (devueltas por error de GSC el 29/11)  📨 ENVIADA 03/12/2026
+## Tanda 79 — cambios del 2026-11-30 (devueltas por error de GSC el 29/11)  📨 ENVIADA 03/12/2026  ✅ PEDIDA 03/12/2026
 
-- [ ] https://www.clinicagessner.com/blog/glucosa-en-ayunas-como-prepararse-resultado  — cambiada 2026-12-01 (post del blog semanal)
-- [ ] https://www.clinicagessner.com/en/blog/glucosa-en-ayunas-como-prepararse-resultado  — cambiada 2026-12-01 (post del blog semanal)
-- [ ] https://www.clinicagessner.com/en  — cambiada 2026-11-30
-- [ ] https://www.clinicagessner.com/  — cambiada 2026-11-29
-- [ ] https://www.clinicagessner.com/en/services/condiciones-cronicas  — cambiada 2026-12-01
-- [ ] https://www.clinicagessner.com/en/services/electrocardiograma  — cambiada 2026-12-01
-- [ ] https://www.clinicagessner.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-01
-- [ ] https://www.clinicagessner.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-01
-- [ ] https://www.clinicagessner.com/en/services/examen-dot  — cambiada 2026-12-01
-- [ ] https://www.clinicagessner.com/en/services/examenes-inmigracion  — cambiada 2026-12-01
+- [x] https://www.clinicagessner.com/blog/glucosa-en-ayunas-como-prepararse-resultado  — cambiada 2026-12-01 (post del blog semanal)
+- [x] https://www.clinicagessner.com/en/blog/glucosa-en-ayunas-como-prepararse-resultado  — cambiada 2026-12-01 (post del blog semanal)
+- [x] https://www.clinicagessner.com/en  — cambiada 2026-11-30
+- [x] https://www.clinicagessner.com/  — cambiada 2026-11-29
+- [x] https://www.clinicagessner.com/en/services/condiciones-cronicas  — cambiada 2026-12-01
+- [x] https://www.clinicagessner.com/en/services/electrocardiograma  — cambiada 2026-12-01
+- [x] https://www.clinicagessner.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-01
+- [x] https://www.clinicagessner.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-01
+- [x] https://www.clinicagessner.com/en/services/examen-dot  — cambiada 2026-12-01
+- [x] https://www.clinicagessner.com/en/services/examenes-inmigracion  — cambiada 2026-12-01
 
 ## Tanda 82 — cambios del 2026-12-01 (GSC: rastreadas/descubiertas sin indexar)
 
@@ -44,6 +44,17 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicagessner.com/services/prueba-strep  — cambiada 2026-12-01
 - [ ] https://www.clinicagessner.com/services/prueba-tuberculosis  — cambiada 2026-12-01
 - [ ] https://www.clinicagessner.com/services/ultrasonido  — cambiada 2026-12-01
+
+## Tanda 84 — cambios del 2026-12-04 (devueltas por error de GSC el 03/12)
+
+- [ ] https://www.clinicagessner.com/en  — cambiada 2026-12-04
+- [ ] https://www.clinicagessner.com/en/blog/glucosa-en-ayunas-como-prepararse-resultado  — cambiada 2026-12-04
+- [ ] https://www.clinicagessner.com/en/services/condiciones-cronicas  — cambiada 2026-12-04
+- [ ] https://www.clinicagessner.com/en/services/electrocardiograma  — cambiada 2026-12-04
+- [ ] https://www.clinicagessner.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-04
+- [ ] https://www.clinicagessner.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-04
+- [ ] https://www.clinicagessner.com/en/services/examen-dot  — cambiada 2026-12-04
+- [ ] https://www.clinicagessner.com/en/services/examenes-inmigracion  — cambiada 2026-12-04
 
 ## Historial (tandas pedidas)
 
