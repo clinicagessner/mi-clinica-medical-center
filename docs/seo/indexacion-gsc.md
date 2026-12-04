@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 1 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 82 — cambios del 2026-12-01 (GSC: rastreadas/descubiertas sin indexar)  📨 ENVIADA 04/12/2026
+## Tanda 82 — cambios del 2026-12-01 (GSC: rastreadas/descubiertas sin indexar)  📨 ENVIADA 04/12/2026  ✅ PEDIDA 04/12/2026
 
-- [ ] https://www.clinicagessner.com/en/services/infecciones-urinarias  — cambiada 2026-12-01
-- [ ] https://www.clinicagessner.com/en/services/ultrasonido  — cambiada 2026-12-01
-- [ ] https://www.clinicagessner.com/services/condiciones-cronicas  — cambiada 2026-12-01
-- [ ] https://www.clinicagessner.com/services/electrocardiograma  — cambiada 2026-12-01
-- [ ] https://www.clinicagessner.com/services/enfermedades-respiratorias  — cambiada 2026-12-01
-- [ ] https://www.clinicagessner.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-01
-- [ ] https://www.clinicagessner.com/services/examen-dot  — cambiada 2026-12-01
-- [ ] https://www.clinicagessner.com/services/examen-heces  — cambiada 2026-12-01
-- [ ] https://www.clinicagessner.com/services/examenes-inmigracion  — cambiada 2026-12-01
-- [ ] https://www.clinicagessner.com/services/extraccion-implantes  — cambiada 2026-12-01
+- [x] https://www.clinicagessner.com/en/services/infecciones-urinarias  — cambiada 2026-12-01
+- [x] https://www.clinicagessner.com/en/services/ultrasonido  — cambiada 2026-12-01
+- [x] https://www.clinicagessner.com/services/condiciones-cronicas  — cambiada 2026-12-01
+- [x] https://www.clinicagessner.com/services/electrocardiograma  — cambiada 2026-12-01
+- [x] https://www.clinicagessner.com/services/enfermedades-respiratorias  — cambiada 2026-12-01
+- [x] https://www.clinicagessner.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-01
+- [x] https://www.clinicagessner.com/services/examen-dot  — cambiada 2026-12-01
+- [x] https://www.clinicagessner.com/services/examen-heces  — cambiada 2026-12-01
+- [x] https://www.clinicagessner.com/services/examenes-inmigracion  — cambiada 2026-12-01
+- [x] https://www.clinicagessner.com/services/extraccion-implantes  — cambiada 2026-12-01
 
 ## Tanda 83 — cambios del 2026-12-01 (GSC: rastreadas/descubiertas sin indexar)
 
