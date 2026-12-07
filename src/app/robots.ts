@@ -32,12 +32,14 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
-        disallow: ["/api/", "/admin/"],
+        // /*?_rsc= = precargas internas de Next.js: que Google gaste el rastreo en los servicios
+        disallow: ["/api/", "/admin/", "/*?_rsc="],
       },
       ...AI_BOTS.map((userAgent) => ({
         userAgent,
         allow: "/",
-        disallow: ["/api/", "/admin/"],
+        // /*?_rsc= = precargas internas de Next.js: que Google gaste el rastreo en los servicios
+        disallow: ["/api/", "/admin/", "/*?_rsc="],
       })),
       // Solo recolecta corpus de entrenamiento; no manda tráfico ni cita.
       { userAgent: "CCBot", disallow: "/" },
