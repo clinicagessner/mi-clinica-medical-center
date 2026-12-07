@@ -6,25 +6,12 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicagessner.com/`, cuenta **miclinicamedicalcenter@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-06; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 70 de 92 URLs del sitemap indexadas · 22 sin indexar (11 descubierta sin indexar · 9 desconocida · 2 sin datos).
+**Estado (actualizado 2026-12-07; URL Inspection API, datos de hoy 2026-12-07):** 72 de 92 URLs del sitemap indexadas · 20 sin indexar (12 descubierta sin indexar · 7 desconocida · 1 otra).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-11 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
+16 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-18).
 <!-- /tandas:auto -->
-
-## Tanda 83 — cambios del 2026-12-01 (GSC: rastreadas/descubiertas sin indexar)  📨 ENVIADA 06/12/2026  ✅ PEDIDA 06/12/2026
-
-- [x] https://www.clinicagessner.com/services/infecciones-urinarias  — cambiada 2026-12-01
-- [x] https://www.clinicagessner.com/services/prueba-strep  — cambiada 2026-12-01
-- [x] https://www.clinicagessner.com/services/prueba-tuberculosis  — cambiada 2026-12-01
-- [x] https://www.clinicagessner.com/services/ultrasonido  — cambiada 2026-12-01
-- [x] https://www.clinicagessner.com/en  — cambiada 2026-12-04
-- [x] https://www.clinicagessner.com/en/blog/glucosa-en-ayunas-como-prepararse-resultado  — cambiada 2026-12-04
-- [x] https://www.clinicagessner.com/en/services/condiciones-cronicas  — cambiada 2026-12-04
-- [x] https://www.clinicagessner.com/en/services/electrocardiograma  — cambiada 2026-12-04
-- [x] https://www.clinicagessner.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-04
-- [x] https://www.clinicagessner.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-04
 
 ## Tanda 85 — cambios del 2026-12-07 (análisis diario: meta del post de antibiótico (amoxicilina) y robots)  📨 ENVIADA 07/12/2026
 
@@ -308,3 +295,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicagessner.com/services/examen-heces  — cambiada 2026-12-01
 - [x] https://www.clinicagessner.com/services/examenes-inmigracion  — cambiada 2026-12-01
 - [x] https://www.clinicagessner.com/services/extraccion-implantes  — cambiada 2026-12-01
+
+## Tanda 83 — cambios del 2026-12-01 (GSC: rastreadas/descubiertas sin indexar)  📨 ENVIADA 06/12/2026  ✅ PEDIDA 06/12/2026
+
+- [x] https://www.clinicagessner.com/services/infecciones-urinarias  — cambiada 2026-12-01
+- [x] https://www.clinicagessner.com/services/prueba-strep  — cambiada 2026-12-01
+- [x] https://www.clinicagessner.com/services/prueba-tuberculosis  — cambiada 2026-12-01
+- [x] https://www.clinicagessner.com/services/ultrasonido  — cambiada 2026-12-01
+- [x] https://www.clinicagessner.com/en  — cambiada 2026-12-04
+- [x] https://www.clinicagessner.com/en/blog/glucosa-en-ayunas-como-prepararse-resultado  — cambiada 2026-12-04
+- [x] https://www.clinicagessner.com/en/services/condiciones-cronicas  — cambiada 2026-12-04
+- [x] https://www.clinicagessner.com/en/services/electrocardiograma  — cambiada 2026-12-04
+- [x] https://www.clinicagessner.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-04
+- [x] https://www.clinicagessner.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-04
