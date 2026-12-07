@@ -26,8 +26,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicagessner.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-04
 - [x] https://www.clinicagessner.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-04
 
-## Tanda 84 — cambios del 2026-12-04 (devueltas por error de GSC el 03/12)
+## Tanda 85 — cambios del 2026-12-07 (análisis diario: meta del post de antibiótico (amoxicilina) y robots)  📨 ENVIADA 07/12/2026
 
+- [ ] https://www.clinicagessner.com/blog/antibiotico-para-la-gripe-cuando-sirve  — cambiada 2026-12-07
+- [ ] https://www.clinicagessner.com/services/infecciones-urinarias  — cambiada 2026-12-07
+- [ ] https://www.clinicagessner.com/en/services/infecciones-urinarias  — cambiada 2026-12-07
 - [ ] https://www.clinicagessner.com/en/services/examen-dot  — cambiada 2026-12-04
 - [ ] https://www.clinicagessner.com/en/services/examenes-inmigracion  — cambiada 2026-12-04
 
