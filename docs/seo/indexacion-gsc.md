@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 11 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 83 — cambios del 2026-12-01 (GSC: rastreadas/descubiertas sin indexar)  📨 ENVIADA 06/12/2026
+## Tanda 83 — cambios del 2026-12-01 (GSC: rastreadas/descubiertas sin indexar)  📨 ENVIADA 06/12/2026  ✅ PEDIDA 06/12/2026
 
-- [ ] https://www.clinicagessner.com/services/infecciones-urinarias  — cambiada 2026-12-01
-- [ ] https://www.clinicagessner.com/services/prueba-strep  — cambiada 2026-12-01
-- [ ] https://www.clinicagessner.com/services/prueba-tuberculosis  — cambiada 2026-12-01
-- [ ] https://www.clinicagessner.com/services/ultrasonido  — cambiada 2026-12-01
-- [ ] https://www.clinicagessner.com/en  — cambiada 2026-12-04
-- [ ] https://www.clinicagessner.com/en/blog/glucosa-en-ayunas-como-prepararse-resultado  — cambiada 2026-12-04
-- [ ] https://www.clinicagessner.com/en/services/condiciones-cronicas  — cambiada 2026-12-04
-- [ ] https://www.clinicagessner.com/en/services/electrocardiograma  — cambiada 2026-12-04
-- [ ] https://www.clinicagessner.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-04
-- [ ] https://www.clinicagessner.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-04
+- [x] https://www.clinicagessner.com/services/infecciones-urinarias  — cambiada 2026-12-01
+- [x] https://www.clinicagessner.com/services/prueba-strep  — cambiada 2026-12-01
+- [x] https://www.clinicagessner.com/services/prueba-tuberculosis  — cambiada 2026-12-01
+- [x] https://www.clinicagessner.com/services/ultrasonido  — cambiada 2026-12-01
+- [x] https://www.clinicagessner.com/en  — cambiada 2026-12-04
+- [x] https://www.clinicagessner.com/en/blog/glucosa-en-ayunas-como-prepararse-resultado  — cambiada 2026-12-04
+- [x] https://www.clinicagessner.com/en/services/condiciones-cronicas  — cambiada 2026-12-04
+- [x] https://www.clinicagessner.com/en/services/electrocardiograma  — cambiada 2026-12-04
+- [x] https://www.clinicagessner.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-04
+- [x] https://www.clinicagessner.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-04
 
 ## Tanda 84 — cambios del 2026-12-04 (devueltas por error de GSC el 03/12)
 
