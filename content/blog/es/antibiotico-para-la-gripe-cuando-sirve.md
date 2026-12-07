@@ -2,7 +2,7 @@
 services: ["enfermedades-respiratorias", "prueba-strep", "vacunas"]
 title: "¿Antibiótico para la gripe? Cuándo sirve y cuándo no"
 metaTitle: "Antibiótico para la gripe fuerte en adultos: ¿cuándo sirve?"
-description: "¿Sirve el antibiótico para la gripe fuerte, con tos o fiebre, en adultos? No: la gripe es un virus. Cuándo sí hace falta y qué alivia. Houston."
+description: "¿Sirve la amoxicilina u otro antibiótico para la gripe fuerte, con tos o fiebre? No: la gripe es un virus. Cuándo sí hace falta y qué alivia."
 date: "2026-10-06"
 updated: "2026-11-06"
 author: "Equipo Nueva Salud Gessner"
