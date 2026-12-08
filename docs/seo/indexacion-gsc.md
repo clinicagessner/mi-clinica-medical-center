@@ -15,6 +15,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 85 — cambios del 2026-12-07 (análisis diario: meta del post de antibiótico (amoxicilina) y robots)  📨 ENVIADA 08/12/2026
 
+- [ ] https://www.clinicagessner.com/blog/oido-tapado-tras-resfriado-dolor-de-oido-adultos  — cambiada 2026-12-08 (post nuevo del blog semanal)
+- [ ] https://www.clinicagessner.com/en/blog/oido-tapado-tras-resfriado-dolor-de-oido-adultos  — cambiada 2026-12-08 (post nuevo del blog semanal)
 - [ ] https://www.clinicagessner.com/blog/antibiotico-para-la-gripe-cuando-sirve  — cambiada 2026-12-07
 - [ ] https://www.clinicagessner.com/services/infecciones-urinarias  — cambiada 2026-12-07
 - [ ] https://www.clinicagessner.com/en/services/infecciones-urinarias  — cambiada 2026-12-07
