@@ -6,14 +6,14 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicagessner.com/`, cuenta **miclinicamedicalcenter@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-07; URL Inspection API, datos de hoy 2026-12-07):** 72 de 92 URLs del sitemap indexadas · 20 sin indexar (12 descubierta sin indexar · 7 desconocida · 1 otra).
+**Estado (actualizado 2026-12-08; URL Inspection API, datos ANTIGUOS del 2026-12-07: antiguos (2026-12-07): --sin-fetch):** 72 de 92 URLs del sitemap indexadas · 20 sin indexar (12 descubierta sin indexar · 7 desconocida · 1 otra).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 16 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-18).
 <!-- /tandas:auto -->
 
-## Tanda 85 — cambios del 2026-12-07 (análisis diario: meta del post de antibiótico (amoxicilina) y robots)  📨 ENVIADA 07/12/2026
+## Tanda 85 — cambios del 2026-12-07 (análisis diario: meta del post de antibiótico (amoxicilina) y robots)  📨 ENVIADA 08/12/2026
 
 - [ ] https://www.clinicagessner.com/blog/antibiotico-para-la-gripe-cuando-sirve  — cambiada 2026-12-07
 - [ ] https://www.clinicagessner.com/services/infecciones-urinarias  — cambiada 2026-12-07
