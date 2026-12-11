@@ -8,6 +8,7 @@ import {
   MapPin,
   CalendarCheck,
   CheckCircle,
+  WhatsappLogo,
 } from "@phosphor-icons/react/dist/ssr";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -19,6 +20,8 @@ export interface PromoView {
   blurb: string;
   includes: string[];
   alt: string;
+  /** Botón de WhatsApp del diálogo (solo las promos que lo llevan). */
+  whatsapp?: { url: string; label: string } | null;
 }
 
 export interface PromoLabels {
@@ -137,6 +140,19 @@ export function PromotionDialog({
           </div>
 
           <div className="flex flex-col gap-2 pt-2">
+            {promo.whatsapp && (
+              <Button asChild className="w-full bg-[#1A7F45] text-white hover:bg-[#156B3A]">
+                <a
+                  href={promo.whatsapp.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`${promo.whatsapp.label} — ${promo.title}`}
+                >
+                  <WhatsappLogo className="mr-2 size-4" weight="fill" />
+                  {promo.whatsapp.label}
+                </a>
+              </Button>
+            )}
             <Button asChild className="w-full">
               <a
                 href={phoneHref}

@@ -360,7 +360,38 @@ export const SERVICES: Service[] = [
   },
 ];
 
-export const PROMOTIONS: Promotion[] = [
+const ALL_PROMOTIONS: Promotion[] = [
+  {
+    slug: "chequeos-buen-ano",
+    title: "Chequeos en Familia: 2 por $179",
+    titleEn: "Family Checkups: 2 for $179",
+    price: "$179",
+    blurb:
+      "Un buen año empieza contigo: 2 chequeos para 2 adultos por $179, cada uno con consulta y análisis de sangre y orina. También Mujer al Día por $149 y Hombre al Día por $99. Escríbenos «SALUD» por WhatsApp. Válido hasta el 15 de enero de 2027, para adultos y sujeto a disponibilidad.",
+    blurbEn:
+      "A good year starts with you: 2 checkups for 2 adults for $179, each with a consultation plus blood and urine tests. Also Women's Checkup for $149 and Men's Checkup for $99. Message us \"SALUD\" on WhatsApp. Valid through January 15, 2027, for adults and subject to availability.",
+    includes: [
+      "En familia, 2 adultos por $179: consulta y análisis de sangre y orina para cada uno",
+      "Mujer al Día $149: consulta, análisis de sangre y orina; Papanicolaou si está indicado",
+      "Hombre al Día $99: consulta y análisis de sangre y orina",
+      "Válido hasta el 15 de enero de 2027",
+    ],
+    includesEn: [
+      "Family, 2 adults for $179: consultation plus blood and urine tests for each",
+      "Women's Checkup $149: consultation, blood and urine tests; Pap smear when indicated",
+      "Men's Checkup $99: consultation plus blood and urine tests",
+      "Valid through January 15, 2027",
+    ],
+    alt: "Promoción de año nuevo en Clínica Hispana Nueva Salud Gessner: 2 chequeos en familia por $179, Mujer al Día $149 y Hombre al Día $99, con consulta y análisis de sangre y orina",
+    altEn: "New Year promotion at Clínica Hispana Nueva Salud Gessner: 2 family checkups for $179, Women's Checkup $149 and Men's Checkup $99, with consultation plus blood and urine tests",
+    validUntil: "2027-01-15",
+    whatsapp: {
+      number: "18328314016",
+      text: "SALUD",
+      label: "Escríbenos «SALUD» por WhatsApp",
+      labelEn: "Message us \"SALUD\" on WhatsApp",
+    },
+  },
   {
     slug: "chequeo-general",
     title: "Chequeo General Completo",
@@ -446,6 +477,10 @@ export const PROMOTIONS: Promotion[] = [
     altEn: "Testosterone Test promotion for $79 at Clínica Hispana Nueva Salud Gessner, Houston",
   },
 ];
+
+// Las promos con fecha de fin dejan de salir al día siguiente (hora de Houston), en el próximo build.
+const HOY_HOUSTON = new Date().toLocaleDateString("en-CA", { timeZone: "America/Chicago" });
+export const PROMOTIONS: Promotion[] = ALL_PROMOTIONS.filter((p) => !p.validUntil || p.validUntil >= HOY_HOUSTON);
 
 export const GREEN_CARD_FEATURES: GreenCardFeature[] = [
   { id: "1", text: "Médico Civil Surgeon certificado por USCIS", included: true },
