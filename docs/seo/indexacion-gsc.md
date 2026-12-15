@@ -16,10 +16,10 @@ Nada pendiente: todas las URLs están indexadas y Google ya rastreó los cambios
 
 ## Historial (tandas pedidas)
 
-## Tanda 91 — cambios del 2026-12-15 (post del blog semanal)  📨 ENVIADA 15/12/2026
+## Tanda 91 — cambios del 2026-12-15 (post del blog semanal)  📨 ENVIADA 15/12/2026  ✅ PEDIDA 15/12/2026
 
-- [ ] https://www.clinicagessner.com/blog/gota-acido-urico-pie-hinchado-despues-de-fiestas  — cambiada 2026-12-15
-- [ ] https://www.clinicagessner.com/en/blog/gota-acido-urico-pie-hinchado-despues-de-fiestas  — cambiada 2026-12-15
+- [x] https://www.clinicagessner.com/blog/gota-acido-urico-pie-hinchado-despues-de-fiestas  — cambiada 2026-12-15
+- [x] https://www.clinicagessner.com/en/blog/gota-acido-urico-pie-hinchado-despues-de-fiestas  — cambiada 2026-12-15
 
 ## Tanda 1  ✅ PEDIDA 05/10/2026
 
