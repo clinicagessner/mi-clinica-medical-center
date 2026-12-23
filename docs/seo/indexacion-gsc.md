@@ -6,41 +6,36 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicagessner.com/`, cuenta **miclinicamedicalcenter@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-22; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 77 de 96 URLs del sitemap indexadas · 19 sin indexar (12 desconocida · 7 descubierta sin indexar).
+**Estado (actualizado 2026-12-23; URL Inspection API, datos de hoy 2026-12-23):** 79 de 98 URLs del sitemap indexadas · 19 sin indexar (12 descubierta sin indexar · 7 desconocida).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 19 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 94 — cambios del 2026-12-22 (post del blog semanal)  📨 ENVIADA 22/12/2026  ✅ PEDIDA 22/12/2026
-
-- [x] https://www.clinicagessner.com/blog/sangrado-de-nariz-aire-seco-calefaccion  — cambiada 2026-12-22
-- [x] https://www.clinicagessner.com/en/blog/sangrado-de-nariz-aire-seco-calefaccion  — cambiada 2026-12-22
-
-## Tanda 92
+## Tanda 95
 
 - [ ] https://www.clinicagessner.com/services/condiciones-cronicas  — cambiada 2026-10-05 · desconocida · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.clinicagessner.com/services/electrocardiograma  — cambiada 2026-10-05 · desconocida · pedida 2026-12-04 · 0 impr.
+- [ ] https://www.clinicagessner.com/services/electrocardiograma  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
 - [ ] https://www.clinicagessner.com/services/enfermedades-respiratorias  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
 - [ ] https://www.clinicagessner.com/services/enfermedades-transmision-sexual  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.clinicagessner.com/services/examen-dot  — cambiada 2026-10-05 · desconocida · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.clinicagessner.com/services/examen-heces  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.clinicagessner.com/services/examenes-inmigracion  — cambiada 2026-11-27 · desconocida · pedida 2026-12-04 · 0 impr.
+- [ ] https://www.clinicagessner.com/services/examen-dot  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
+- [ ] https://www.clinicagessner.com/services/examen-heces  — cambiada 2026-10-05 · desconocida · pedida 2026-12-04 · 0 impr.
+- [ ] https://www.clinicagessner.com/services/examenes-inmigracion  — cambiada 2026-11-27 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
 - [ ] https://www.clinicagessner.com/services/extraccion-implantes  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
 - [ ] https://www.clinicagessner.com/services/infecciones-urinarias  — cambiada 2026-11-07 · desconocida · pedida 2026-12-08 · 0 impr.
-- [ ] https://www.clinicagessner.com/services/prueba-tuberculosis  — cambiada 2026-10-05 · desconocida · pedida 2026-12-06 · 0 impr.
+- [ ] https://www.clinicagessner.com/services/prueba-tuberculosis  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
 
-## Tanda 93
+## Tanda 96
 
 - [ ] https://www.clinicagessner.com/services/ultrasonido  — cambiada 2026-10-05 · desconocida · pedida 2026-12-06 · 0 impr.
 - [ ] https://www.clinicagessner.com/en/services/condiciones-cronicas  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
-- [ ] https://www.clinicagessner.com/en/services/electrocardiograma  — cambiada 2026-10-05 · desconocida · pedida 2026-12-06 · 0 impr.
-- [ ] https://www.clinicagessner.com/en/services/enfermedades-respiratorias  — cambiada 2026-10-05 · desconocida · pedida 2026-12-06 · 0 impr.
-- [ ] https://www.clinicagessner.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-10-05 · desconocida · pedida 2026-12-06 · 0 impr.
+- [ ] https://www.clinicagessner.com/en/services/electrocardiograma  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
+- [ ] https://www.clinicagessner.com/en/services/enfermedades-respiratorias  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
+- [ ] https://www.clinicagessner.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
 - [ ] https://www.clinicagessner.com/en/services/examen-dot  — cambiada 2026-10-05 · desconocida · pedida 2026-12-08 · 0 impr.
 - [ ] https://www.clinicagessner.com/en/services/examenes-inmigracion  — cambiada 2026-11-27 · desconocida · pedida 2026-12-08 · 0 impr.
 - [ ] https://www.clinicagessner.com/en/services/infecciones-urinarias  — cambiada 2026-11-07 · descubierta sin indexar · pedida 2026-12-08 · 0 impr.
-- [ ] https://www.clinicagessner.com/en/services/ultrasonido  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
+- [ ] https://www.clinicagessner.com/en/services/ultrasonido  — cambiada 2026-10-05 · desconocida · pedida 2026-12-04 · 0 impr.
 
 ## Historial (tandas pedidas)
 
@@ -360,3 +355,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 - [x] https://www.clinicagessner.com/blog/gota-acido-urico-pie-hinchado-despues-de-fiestas  — cambiada 2026-12-15
 - [x] https://www.clinicagessner.com/en/blog/gota-acido-urico-pie-hinchado-despues-de-fiestas  — cambiada 2026-12-15
+
+## Tanda 94 — cambios del 2026-12-22 (post del blog semanal)  📨 ENVIADA 22/12/2026  ✅ PEDIDA 22/12/2026
+
+- [x] https://www.clinicagessner.com/blog/sangrado-de-nariz-aire-seco-calefaccion  — cambiada 2026-12-22
+- [x] https://www.clinicagessner.com/en/blog/sangrado-de-nariz-aire-seco-calefaccion  — cambiada 2026-12-22
