@@ -10,6 +10,7 @@ import { SERVICE_FAQS } from "@/lib/service-faqs";
 import { getAllPosts } from "@/lib/blog";
 import en from "@/messages/en.json";
 import es from "@/messages/es.json";
+import { I693_PAUSADO, I693_SERVICE_SLUGS } from "@/lib/pausas";
 
 /**
  * Genera /llms.txt y /llms-full.txt desde los mismos datos que renderizan el
@@ -24,6 +25,10 @@ const esServices = es.serviceData as Record<string, ServiceCopy>;
 const enFaq = en.faq as Record<string, string>;
 
 const BASE = SITE_CONFIG.baseUrl;
+
+// Coletilla del I-693 pausado en la ficha del servicio: los asistentes de IA citan llms.txt tal cual.
+const pausa = (slug: string) =>
+  I693_PAUSADO && I693_SERVICE_SLUGS.includes(slug) ? " Notice: temporarily paused until further notice." : "";
 const WHATSAPP_DIGITS = CONTACT_INFO.whatsapp.replace(/\D/g, "");
 
 // Zonas listadas en la sección "Áreas que servimos" de cada página de servicio.
@@ -90,7 +95,7 @@ function servicesShort(): string {
       const c = enServices[s.slug];
       const esTitle = esServices[s.slug]?.title ?? s.title;
       return `### ${c?.title ?? s.title} (${esTitle})
-${c?.description ?? ""}
+${c?.description ?? ""}${pausa(s.slug)}
 URL: [Spanish](${BASE}/services/${s.slug}) | [English](${BASE}/en/services/${s.slug})`;
     });
   return `## Medical Services Offered (${SERVICES.length})\n\n${items.join("\n\n")}\n`;
@@ -110,7 +115,7 @@ function servicesFull(): string {
 URL: [Spanish](${BASE}/services/${s.slug}) | [English](${BASE}/en/services/${s.slug})
 Category: ${s.category}
 
-${c?.description ?? ""}
+${c?.description ?? ""}${pausa(s.slug)}
 
 ${c?.longDescription ?? ""}
 
