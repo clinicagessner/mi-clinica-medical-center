@@ -26,6 +26,7 @@ import { seoTitle, seoDescription, buildSocial, buildAlternates, ADS_LANDING_SLU
 import { AvisoPausaI693 } from "@/components/ui/aviso-pausa";
 import { I693_SERVICE_SLUGS } from "@/lib/pausas";
 
+import { metaUnica } from "@/lib/meta-unica";
 type Props = {
   params: Promise<{ locale: string; slug: string }>;
 };
@@ -40,7 +41,7 @@ export async function generateStaticParams() {
   return paths;
 }
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
+async function metadataBase({ params }: Props): Promise<Metadata> {
   const { locale, slug } = await params;
   const service = SERVICES.find((s) => s.slug === slug);
 
@@ -413,4 +414,9 @@ export default async function ServiceDetailPage({ params }: Props) {
       </div>
     </>
   );
+}
+
+export async function generateMetadata(props: Parameters<typeof metadataBase>[0]) {
+  const { locale, slug } = await props.params;
+  return metaUnica(await metadataBase(props), "services", locale, slug);
 }
