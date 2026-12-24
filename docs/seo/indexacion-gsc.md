@@ -17,6 +17,12 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicagessner.com/promociones  — cambiada 2026-12-25
 - [ ] https://www.clinicagessner.com/en/promociones  — cambiada 2026-12-25
 
+## Tanda 98 — cambios del 2026-12-25 (Textos de servicio con redacción propia)
+
+- [ ] https://www.clinicagessner.com/en/services/ginecologia  — cambiada 2026-12-25
+- [ ] https://www.clinicagessner.com/services/farmacia  — cambiada 2026-12-25
+- [ ] https://www.clinicagessner.com/en/services/farmacia  — cambiada 2026-12-25
+
 ## Tanda 95
 
 - [ ] https://www.clinicagessner.com/services/condiciones-cronicas  — cambiada 2026-10-05 · desconocida · pedida 2026-12-04 · 0 impr.
