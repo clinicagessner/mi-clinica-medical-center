@@ -12,6 +12,11 @@ Propiedad: `https://www.clinicagessner.com/`, cuenta **miclinicamedicalcenter@gm
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
+## Tanda 97 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)
+
+- [ ] https://www.clinicagessner.com/promociones  — cambiada 2026-12-25
+- [ ] https://www.clinicagessner.com/en/promociones  — cambiada 2026-12-25
+
 ## Tanda 95
 
 - [ ] https://www.clinicagessner.com/services/condiciones-cronicas  — cambiada 2026-10-05 · desconocida · pedida 2026-12-04 · 0 impr.
