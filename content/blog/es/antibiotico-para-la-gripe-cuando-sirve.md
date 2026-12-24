@@ -4,11 +4,13 @@ title: "¿Antibiótico para la gripe? Cuándo sirve y cuándo no"
 metaTitle: "Antibiótico para la gripe fuerte en adultos: ¿cuándo sirve?"
 description: "¿Sirve la amoxicilina u otro antibiótico para la gripe fuerte, con tos o fiebre? No: la gripe es un virus. Cuándo sí hace falta y qué alivia."
 date: "2026-10-06"
-updated: "2026-11-06"
+updated: "2026-12-24"
 author: "Equipo Nueva Salud Gessner"
 image: "/images/services/enfermedades-respiratorias.webp"
 featured: false
 ---
+
+**En resumen:** ningún antibiótico cura la gripe, ni la amoxicilina ni otro «más fuerte», porque la gripe la causa un virus y los antibióticos solo actúan contra bacterias. En adultos, el antibiótico solo se receta si la gripe se complica con una infección bacteriana, como una neumonía o una garganta con estreptococo, y eso lo decide el equipo médico después de revisarte. Para la gripe con tos y fiebre lo que ayuda es descanso, líquidos, medicamentos para los síntomas y, en personas de riesgo, un antiviral en los dos primeros días.
 
 Cada otoño se repite la escena en muchas casas de Spring Branch: alguien amanece con fiebre, dolor de cuerpo y tos, y la primera idea es buscar un antibiótico. A veces sale del cajón de la cocina, sobrante de otra enfermedad; a veces lo manda un pariente desde México o lo vende alguien del barrio. La intención es buena, porque nadie quiere pasar una semana en cama, pero con la influenza ese atajo casi nunca funciona. En este artículo te explicamos por qué, en qué situaciones el antibiótico sí tiene un papel y qué te conviene hacer en su lugar.
 

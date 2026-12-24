@@ -4,11 +4,13 @@ title: "Antibiotics for the Flu? When They Help and When They Don't"
 metaTitle: "Antibiotics for a Bad Flu in Adults: When Do They Help?"
 description: "Do antibiotics help a bad flu with cough or fever in adults? No: the flu is a virus. When you do need one and what really helps. Houston."
 date: "2026-10-06"
-updated: "2026-11-06"
+updated: "2026-12-24"
 author: "Equipo Nueva Salud Gessner"
 image: "/images/services/enfermedades-respiratorias.webp"
 featured: false
 ---
+
+**In short:** no antibiotic cures the flu, not amoxicillin and not a "stronger" one, because the flu is caused by a virus and antibiotics only work against bacteria. In adults, an antibiotic is prescribed only when the flu is complicated by a bacterial infection, such as pneumonia or strep throat, and the medical team decides that after examining you. For flu with cough and fever, what helps is rest, fluids, medicine for the symptoms and, for people at higher risk, an antiviral within the first two days.
 
 Every fall, the same thing happens in plenty of Spring Branch households: someone wakes up with a fever, body aches and a cough, and the first instinct is to reach for an antibiotic. Sometimes it's a leftover bottle from the kitchen drawer; sometimes a relative mails it from Mexico or a neighbor sells a few pills. The intention is good, because nobody wants to lose a week in bed, but with influenza that shortcut almost never works. Below we explain why, when an antibiotic does have a role, and what to do instead.
 
