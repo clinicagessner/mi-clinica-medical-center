@@ -128,7 +128,7 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
       "question": "¿La consulta de ginecología es gratis?",
       "answer": "La consulta inicial es gratis; los exámenes y el tratamiento se pagan aparte. En la misma clínica se hacen el papanicolaou y el ultrasonido, y si eliges la inyección anticonceptiva se aplica en el consultorio.",
       "questionEn": "Is the gynecology visit free?",
-      "answerEn": "The initial consultation is free; tests and treatment are paid separately. The Pap smear and the ultrasound are done at the same clinic, and if you choose the birth control shot it is given in the exam room."
+      "answerEn": "Your first visit is free, and any tests or treatment are paid on their own. At our Gessner Rd clinic we also do the Pap smear and the ultrasound, and if you pick the birth control shot, it's given right in the exam room."
     }
   ],
   "prueba-embarazo": [
@@ -580,15 +580,15 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
   "farmacia": [
     {
       "question": "¿La clínica tiene farmacia?",
-      "answer": "No. Al terminar tu consulta enviamos la receta de forma electrónica a la farmacia que tú elijas, cerca de tu casa o de tu trabajo, y la recoges cuando te quede mejor. Así no cargas con un papel ni tienes que volver por él.",
+      "answer": "No tenemos farmacia propia en Gessner Rd. Lo que hacemos es mandar su receta por vía electrónica, en cuanto termina la consulta, a la farmacia que usted prefiera; ahí la recoge cuando pueda, sin papeles de por medio.",
       "questionEn": "Does the clinic have a pharmacy?",
       "answerEn": "No. After your visit we send your prescription electronically to the pharmacy you choose, near home or work, and you pick it up whenever it suits you. No paper to carry and no second trip to get it."
     },
     {
       "question": "¿Qué necesito decirles para que la receta llegue a mi farmacia?",
-      "answer": "El nombre de la farmacia y la calle o la intersección donde está; si no la recuerdas, la buscamos contigo en el celular. Si ya compras ahí tus medicamentos de siempre, conviene elegir esa misma para que tengan tu lista completa.",
+      "answer": "Basta con decirnos cuál farmacia es y en qué calle o cruce queda; si no está seguro, la buscamos juntos en el teléfono. Si es donde ya surte sus medicinas de siempre, mejor, porque así tienen todo su historial.",
       "questionEn": "What do I need to tell you so the prescription reaches my pharmacy?",
-      "answerEn": "The pharmacy's name and the street or intersection where it is; if you don't remember, we'll look it up with you on your phone. If you already fill your regular medications there, it's best to pick that one so they have your full list."
+      "answerEn": "Just tell us which pharmacy it is and what street or corner it's on; if you're not sure, we'll find it together on your phone. If it's where you already fill your usual medicines, even better, since they'll have your whole history."
     },
     {
       "question": "¿Me explican cómo tomar el medicamento?",
