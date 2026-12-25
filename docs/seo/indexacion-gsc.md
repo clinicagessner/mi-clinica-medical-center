@@ -6,10 +6,11 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicagessner.com/`, cuenta **miclinicamedicalcenter@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-25; URL Inspection API, datos ANTIGUOS del 2026-12-23: antiguos (2026-12-23): --sin-fetch):** 79 de 98 URLs del sitemap indexadas · 19 sin indexar (12 descubierta sin indexar · 7 desconocida).
+**Estado (actualizado 2026-12-25; URL Inspection API, datos ANTIGUOS del 2026-10-02: antiguos (2026-10-02): --sin-fetch):** 42 de 98 URLs del sitemap indexadas · 56 sin indexar (24 sin datos · 22 descubierta sin indexar · 7 desconocida · 3 rastreada sin indexar).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 1 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 14 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 3 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 42 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
+7 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-29).
 <!-- /tandas:auto -->
 
 ## Tanda 99 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
@@ -28,26 +29,72 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 - [ ] https://www.clinicagessner.com/  — cambiada 2026-12-25
 
-## Tanda 106
+## Tanda 108 — cambios del 2026-12-25 (metas completas)
 
-- [ ] https://www.clinicagessner.com/en  — cambiada 2026-12-25 · rastreada 2026-12-22 · indexada · pedida 2026-12-11 · 3417 impr.
+- [ ] https://www.clinicagessner.com/services/farmacia  — cambiada 2026-12-25
+- [ ] https://www.clinicagessner.com/en/services/farmacia  — cambiada 2026-12-25
+- [ ] https://www.clinicagessner.com/blog/vitamina-b12-houston-beneficios-sintomas-inyecciones  — cambiada 2026-12-25
+- [ ] https://www.clinicagessner.com/en/blog/vitamina-b12-houston-beneficios-sintomas-inyecciones  — cambiada 2026-12-25
+
+## Tanda 109
+
+- [ ] https://www.clinicagessner.com/en  — cambiada 2026-12-25 · rastreada 2026-09-20 · indexada · pedida 2026-12-11 · 3034 impr.
+- [ ] https://www.clinicagessner.com/en/blog/bienvenidos-nueva-pagina-web  — cambiada 2026-10-05 · rastreada 2026-08-21 · indexada · 520 impr.
+- [ ] https://www.clinicagessner.com/en/services/anticonceptivos  — cambiada 2026-10-05 · descubierta sin indexar · 0 impr.
+- [ ] https://www.clinicagessner.com/blog/analisis-de-sangre-hombre-psa-glucosa-colesterol  — cambiada 2026-11-24 · sin datos de inspección · pedida 2026-11-24 · 0 impr.
+- [ ] https://www.clinicagessner.com/blog/bienvenidos-nueva-pagina-web  — cambiada 2026-10-05 · desconocida · pedida 2026-10-06 · 0 impr.
+- [ ] https://www.clinicagessner.com/blog/consejos-para-cuidar-tu-salud  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-10-06 · 0 impr.
+- [ ] https://www.clinicagessner.com/blog/examen-de-orina-vs-urocultivo  — cambiada 2026-11-20 · sin datos de inspección · pedida 2026-11-21 · 0 impr.
+- [ ] https://www.clinicagessner.com/blog/glucosa-en-ayunas-como-prepararse-resultado  — cambiada 2026-12-01 · sin datos de inspección · pedida 2026-12-03 · 0 impr.
+- [ ] https://www.clinicagessner.com/blog/lombrices-en-ninos-comezon-examen-de-heces  — cambiada 2026-11-03 · sin datos de inspección · pedida 2026-11-03 · 0 impr.
+- [ ] https://www.clinicagessner.com/blog/oido-tapado-tras-resfriado-dolor-de-oido-adultos  — cambiada 2026-12-08 · sin datos de inspección · pedida 2026-12-08 · 0 impr.
+
+## Tanda 110
+
+- [ ] https://www.clinicagessner.com/blog/palpitaciones-corazon-acelerado-causas  — cambiada 2026-11-20 · sin datos de inspección · pedida 2026-11-21 · 0 impr.
+- [ ] https://www.clinicagessner.com/blog/pelo-encarnado-foliculitis-barba-axilas-piernas  — cambiada 2026-11-10 · sin datos de inspección · pedida 2026-11-11 · 0 impr.
+- [ ] https://www.clinicagessner.com/blog/retraso-de-la-regla-causas-embarazo-estres  — cambiada 2026-11-17 · sin datos de inspección · pedida 2026-11-17 · 0 impr.
+- [ ] https://www.clinicagessner.com/blog/ultrasonido-o-rayos-x-diferencias-radiacion  — cambiada 2026-11-20 · sin datos de inspección · pedida 2026-11-21 · 0 impr.
+- [ ] https://www.clinicagessner.com/services/anticonceptivos  — cambiada 2026-10-05 · desconocida · pedida 2026-10-13 · 0 impr.
+- [ ] https://www.clinicagessner.com/services/cirugias-menores  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-10-13 · 0 impr.
 - [ ] https://www.clinicagessner.com/services/electrocardiograma  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.clinicagessner.com/services/examen-dot  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.clinicagessner.com/services/examen-heces  — cambiada 2026-10-05 · desconocida · pedida 2026-12-04 · 0 impr.
+- [ ] https://www.clinicagessner.com/services/examen-dot  — cambiada 2026-10-05 · desconocida · pedida 2026-12-04 · 0 impr.
+- [ ] https://www.clinicagessner.com/services/examen-heces  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
 - [ ] https://www.clinicagessner.com/services/examenes-inmigracion  — cambiada 2026-11-27 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
+
+## Tanda 111
+
 - [ ] https://www.clinicagessner.com/services/extraccion-implantes  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.clinicagessner.com/services/infecciones-urinarias  — cambiada 2026-11-07 · desconocida · pedida 2026-12-08 · 0 impr.
-- [ ] https://www.clinicagessner.com/services/prueba-tuberculosis  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
-- [ ] https://www.clinicagessner.com/services/ultrasonido  — cambiada 2026-10-05 · desconocida · pedida 2026-12-06 · 0 impr.
+- [ ] https://www.clinicagessner.com/services/infecciones-urinarias  — cambiada 2026-11-06 · descubierta sin indexar · pedida 2026-12-08 · 0 impr.
+- [ ] https://www.clinicagessner.com/services/prueba-strep  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
+- [ ] https://www.clinicagessner.com/services/prueba-tuberculosis  — cambiada 2026-10-05 · desconocida · pedida 2026-12-06 · 0 impr.
+- [ ] https://www.clinicagessner.com/services/tiroides  — cambiada 2026-10-05 · rastreada 2026-09-30 · rastreada sin indexar · pedida 2026-10-18 · 0 impr.
+- [ ] https://www.clinicagessner.com/services/ultrasonido  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
+- [ ] https://www.clinicagessner.com/en/blog  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-10-21 · 0 impr.
+- [ ] https://www.clinicagessner.com/en/blog/analisis-de-sangre-hombre-psa-glucosa-colesterol  — cambiada 2026-11-24 · sin datos de inspección · pedida 2026-11-24 · 0 impr.
+- [ ] https://www.clinicagessner.com/en/blog/consejos-para-cuidar-tu-salud  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-10-21 · 0 impr.
+- [ ] https://www.clinicagessner.com/en/blog/examen-de-orina-vs-urocultivo  — cambiada 2026-11-20 · sin datos de inspección · pedida 2026-11-21 · 0 impr.
+
+## Tanda 112
+
+- [ ] https://www.clinicagessner.com/en/blog/glucosa-en-ayunas-como-prepararse-resultado  — cambiada 2026-12-01 · sin datos de inspección · pedida 2026-12-06 · 0 impr.
+- [ ] https://www.clinicagessner.com/en/blog/lombrices-en-ninos-comezon-examen-de-heces  — cambiada 2026-11-03 · sin datos de inspección · pedida 2026-11-03 · 0 impr.
+- [ ] https://www.clinicagessner.com/en/blog/oido-tapado-tras-resfriado-dolor-de-oido-adultos  — cambiada 2026-12-08 · sin datos de inspección · pedida 2026-12-08 · 0 impr.
+- [ ] https://www.clinicagessner.com/en/blog/palpitaciones-corazon-acelerado-causas  — cambiada 2026-11-20 · sin datos de inspección · pedida 2026-11-21 · 0 impr.
+- [ ] https://www.clinicagessner.com/en/blog/pelo-encarnado-foliculitis-barba-axilas-piernas  — cambiada 2026-11-10 · sin datos de inspección · pedida 2026-11-11 · 0 impr.
+- [ ] https://www.clinicagessner.com/en/blog/retraso-de-la-regla-causas-embarazo-estres  — cambiada 2026-11-17 · sin datos de inspección · pedida 2026-11-17 · 0 impr.
+- [ ] https://www.clinicagessner.com/en/blog/ultrasonido-o-rayos-x-diferencias-radiacion  — cambiada 2026-11-20 · sin datos de inspección · pedida 2026-11-21 · 0 impr.
+- [ ] https://www.clinicagessner.com/en/services  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-11-04 · 0 impr.
 - [ ] https://www.clinicagessner.com/en/services/electrocardiograma  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
-
-## Tanda 107
-
 - [ ] https://www.clinicagessner.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
-- [ ] https://www.clinicagessner.com/en/services/examen-dot  — cambiada 2026-10-05 · desconocida · pedida 2026-12-08 · 0 impr.
-- [ ] https://www.clinicagessner.com/en/services/examenes-inmigracion  — cambiada 2026-11-27 · desconocida · pedida 2026-12-08 · 0 impr.
-- [ ] https://www.clinicagessner.com/en/services/infecciones-urinarias  — cambiada 2026-11-07 · descubierta sin indexar · pedida 2026-12-08 · 0 impr.
-- [ ] https://www.clinicagessner.com/en/services/ultrasonido  — cambiada 2026-10-05 · desconocida · pedida 2026-12-04 · 0 impr.
+
+## Tanda 113
+
+- [ ] https://www.clinicagessner.com/en/services/examen-dot  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-12-08 · 0 impr.
+- [ ] https://www.clinicagessner.com/en/services/examenes-inmigracion  — cambiada 2026-11-27 · descubierta sin indexar · pedida 2026-12-08 · 0 impr.
+- [ ] https://www.clinicagessner.com/en/services/extraccion-implantes  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-10-22 · 0 impr.
+- [ ] https://www.clinicagessner.com/en/services/infecciones-urinarias  — cambiada 2026-11-06 · desconocida · pedida 2026-12-08 · 0 impr.
+- [ ] https://www.clinicagessner.com/en/services/ultrasonido  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
 
 ## Historial (tandas pedidas)
 
