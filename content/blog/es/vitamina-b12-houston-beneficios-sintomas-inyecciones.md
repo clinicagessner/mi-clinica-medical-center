@@ -2,6 +2,7 @@
 services: ["sueros-vitaminados", "examenes-sangre", "condiciones-cronicas"]
 title: "Vitamina B12: Beneficios, Deficiencia e Inyección en Houston"
 description: "Inyección de vitamina B12 en Houston, TX: beneficios, síntomas de deficiencia, quiénes tienen más riesgo y cuándo conviene la inyección. Atención en español, sin cita y sin seguro."
+metaDescription: "Inyección de vitamina B12 en Houston, TX: beneficios, síntomas de deficiencia, quiénes tienen más riesgo y cuándo conviene. En español y sin cita."
 date: "2026-08-18"
 updated: "2026-09-02"
 author: "Equipo Nueva Salud Gessner"

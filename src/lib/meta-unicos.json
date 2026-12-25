@@ -22,5 +22,11 @@
  },
  "en|services|unas-encarnadas": {
   "d": "Ingrown toenail removal on Gessner Rd, Houston. Procedure with local anesthesia in Spanish, with affordable pricing."
+ },
+ "es|services|farmacia": {
+  "d": "Receta electrónica en Houston: al terminar tu consulta enviamos la receta a la farmacia que prefieras, cerca de tu casa o del trabajo."
+ },
+ "en|services|farmacia": {
+  "d": "E-prescriptions in Houston: after your visit we send your prescription to the pharmacy you choose, near home or work."
  }
 }
