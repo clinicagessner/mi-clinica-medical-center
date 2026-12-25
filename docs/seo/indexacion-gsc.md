@@ -12,24 +12,21 @@ Propiedad: `https://www.clinicagessner.com/`, cuenta **miclinicamedicalcenter@gm
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 97 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)
+## Tanda 97 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)  📨 ENVIADA 25/12/2026
 
 - [ ] https://www.clinicagessner.com/promociones  — cambiada 2026-12-25
 - [ ] https://www.clinicagessner.com/en/promociones  — cambiada 2026-12-25
-
-## Tanda 98 — cambios del 2026-12-25 (Textos de servicio con redacción propia)
-
 - [ ] https://www.clinicagessner.com/en/services/ginecologia  — cambiada 2026-12-25
 - [ ] https://www.clinicagessner.com/services/farmacia  — cambiada 2026-12-25
 - [ ] https://www.clinicagessner.com/en/services/farmacia  — cambiada 2026-12-25
-
-## Tanda 99 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
-
 - [ ] https://www.clinicagessner.com/  — cambiada 2026-12-24
 - [ ] https://www.clinicagessner.com/blog/antibiotico-para-la-gripe-cuando-sirve  — cambiada 2026-12-24
 - [ ] https://www.clinicagessner.com/en/blog/antibiotico-para-la-gripe-cuando-sirve  — cambiada 2026-12-24
 - [ ] https://www.clinicagessner.com/services/examen-fisico-escolar  — cambiada 2026-12-24
 - [ ] https://www.clinicagessner.com/en/services/unas-encarnadas  — cambiada 2026-12-24
+
+## Tanda 99 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
+
 - [ ] https://www.clinicagessner.com/services/condiciones-cronicas  — cambiada 2026-12-24
 - [ ] https://www.clinicagessner.com/en/services/condiciones-cronicas  — cambiada 2026-12-24
 - [ ] https://www.clinicagessner.com/services/enfermedades-respiratorias  — cambiada 2026-12-24
