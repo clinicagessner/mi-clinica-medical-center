@@ -12,19 +12,6 @@ Propiedad: `https://www.clinicagessner.com/`, cuenta **miclinicamedicalcenter@gm
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 97 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)  📨 ENVIADA 25/12/2026  ✅ PEDIDA 25/12/2026
-
-- [x] https://www.clinicagessner.com/promociones  — cambiada 2026-12-25
-- [x] https://www.clinicagessner.com/en/promociones  — cambiada 2026-12-25
-- [x] https://www.clinicagessner.com/en/services/ginecologia  — cambiada 2026-12-25
-- [x] https://www.clinicagessner.com/services/farmacia  — cambiada 2026-12-25
-- [x] https://www.clinicagessner.com/en/services/farmacia  — cambiada 2026-12-25
-- [x] https://www.clinicagessner.com/  — cambiada 2026-12-24
-- [x] https://www.clinicagessner.com/blog/antibiotico-para-la-gripe-cuando-sirve  — cambiada 2026-12-24
-- [x] https://www.clinicagessner.com/en/blog/antibiotico-para-la-gripe-cuando-sirve  — cambiada 2026-12-24
-- [x] https://www.clinicagessner.com/services/examen-fisico-escolar  — cambiada 2026-12-24
-- [x] https://www.clinicagessner.com/en/services/unas-encarnadas  — cambiada 2026-12-24
-
 ## Tanda 99 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
 
 - [ ] https://www.clinicagessner.com/services/condiciones-cronicas  — cambiada 2026-12-24
@@ -37,7 +24,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 - [ ] https://www.clinicagessner.com/services/ginecologia  — cambiada 2026-12-24
 
-## Tanda 103
+## Tanda 105 — cambios del 2026-12-25 (texto propio por clínica (tarjetas, walk-in, plantilla) y metas)
+
+- [ ] https://www.clinicagessner.com/  — cambiada 2026-12-25
+
+## Tanda 106
 
 - [ ] https://www.clinicagessner.com/en  — cambiada 2026-12-25 · rastreada 2026-12-22 · indexada · pedida 2026-12-11 · 3417 impr.
 - [ ] https://www.clinicagessner.com/services/electrocardiograma  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
@@ -50,7 +41,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicagessner.com/services/ultrasonido  — cambiada 2026-10-05 · desconocida · pedida 2026-12-06 · 0 impr.
 - [ ] https://www.clinicagessner.com/en/services/electrocardiograma  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
 
-## Tanda 104
+## Tanda 107
 
 - [ ] https://www.clinicagessner.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
 - [ ] https://www.clinicagessner.com/en/services/examen-dot  — cambiada 2026-10-05 · desconocida · pedida 2026-12-08 · 0 impr.
@@ -381,3 +372,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 - [x] https://www.clinicagessner.com/blog/sangrado-de-nariz-aire-seco-calefaccion  — cambiada 2026-12-22
 - [x] https://www.clinicagessner.com/en/blog/sangrado-de-nariz-aire-seco-calefaccion  — cambiada 2026-12-22
+
+## Tanda 97 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)  📨 ENVIADA 25/12/2026  ✅ PEDIDA 25/12/2026
+
+- [x] https://www.clinicagessner.com/promociones  — cambiada 2026-12-25
+- [x] https://www.clinicagessner.com/en/promociones  — cambiada 2026-12-25
+- [x] https://www.clinicagessner.com/en/services/ginecologia  — cambiada 2026-12-25
+- [x] https://www.clinicagessner.com/services/farmacia  — cambiada 2026-12-25
+- [x] https://www.clinicagessner.com/en/services/farmacia  — cambiada 2026-12-25
+- [x] https://www.clinicagessner.com/  — cambiada 2026-12-24
+- [x] https://www.clinicagessner.com/blog/antibiotico-para-la-gripe-cuando-sirve  — cambiada 2026-12-24
+- [x] https://www.clinicagessner.com/en/blog/antibiotico-para-la-gripe-cuando-sirve  — cambiada 2026-12-24
+- [x] https://www.clinicagessner.com/services/examen-fisico-escolar  — cambiada 2026-12-24
+- [x] https://www.clinicagessner.com/en/services/unas-encarnadas  — cambiada 2026-12-24
