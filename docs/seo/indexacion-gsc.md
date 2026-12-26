@@ -12,17 +12,17 @@ Propiedad: `https://www.clinicagessner.com/`, cuenta **miclinicamedicalcenter@gm
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 99 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 26/12/2026
+## Tanda 99 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 26/12/2026  ✅ PEDIDA 26/12/2026
 
-- [ ] https://www.clinicagessner.com/services/condiciones-cronicas  — cambiada 2026-12-24
-- [ ] https://www.clinicagessner.com/en/services/condiciones-cronicas  — cambiada 2026-12-24
-- [ ] https://www.clinicagessner.com/services/enfermedades-respiratorias  — cambiada 2026-12-24
-- [ ] https://www.clinicagessner.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-24
-- [ ] https://www.clinicagessner.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-24
-- [ ] https://www.clinicagessner.com/services/ginecologia  — cambiada 2026-12-24
-- [ ] https://www.clinicagessner.com/blog/vitamina-b12-houston-beneficios-sintomas-inyecciones  — cambiada 2026-12-25
-- [ ] https://www.clinicagessner.com/en/blog/vitamina-b12-houston-beneficios-sintomas-inyecciones  — cambiada 2026-12-25
-- [ ] https://www.clinicagessner.com/en  — cambiada 2026-12-25 · rastreada 2026-12-22 · indexada · pedida 2026-12-11 · 3417 impr.
+- [x] https://www.clinicagessner.com/services/condiciones-cronicas  — cambiada 2026-12-24
+- [x] https://www.clinicagessner.com/en/services/condiciones-cronicas  — cambiada 2026-12-24
+- [x] https://www.clinicagessner.com/services/enfermedades-respiratorias  — cambiada 2026-12-24
+- [x] https://www.clinicagessner.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-24
+- [x] https://www.clinicagessner.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-24
+- [x] https://www.clinicagessner.com/services/ginecologia  — cambiada 2026-12-24
+- [x] https://www.clinicagessner.com/blog/vitamina-b12-houston-beneficios-sintomas-inyecciones  — cambiada 2026-12-25
+- [x] https://www.clinicagessner.com/en/blog/vitamina-b12-houston-beneficios-sintomas-inyecciones  — cambiada 2026-12-25
+- [x] https://www.clinicagessner.com/en  — cambiada 2026-12-25 · rastreada 2026-12-22 · indexada · pedida 2026-12-11 · 3417 impr.
 
 ## Tanda 109
 
