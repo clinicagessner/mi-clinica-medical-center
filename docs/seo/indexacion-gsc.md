@@ -6,25 +6,19 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicagessner.com/`, cuenta **miclinicamedicalcenter@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-26; URL Inspection API, datos ANTIGUOS del 2026-12-23: antiguos (2026-12-23): --sin-fetch):** 79 de 98 URLs del sitemap indexadas · 19 sin indexar (12 descubierta sin indexar · 7 desconocida).
+**Estado (actualizado 2026-12-27; URL Inspection API, datos ANTIGUOS del 2026-12-23: antiguos (2026-12-23): --sin-fetch):** 79 de 98 URLs del sitemap indexadas · 19 sin indexar (12 descubierta sin indexar · 7 desconocida).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 1 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 14 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 2 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 14 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
+5 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-09).
 <!-- /tandas:auto -->
 
-## Tanda 99 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 26/12/2026  ✅ PEDIDA 26/12/2026
+## Tanda 100  📨 ENVIADA 27/12/2026
 
-- [x] https://www.clinicagessner.com/services/condiciones-cronicas  — cambiada 2026-12-24
-- [x] https://www.clinicagessner.com/en/services/condiciones-cronicas  — cambiada 2026-12-24
-- [x] https://www.clinicagessner.com/services/enfermedades-respiratorias  — cambiada 2026-12-24
-- [x] https://www.clinicagessner.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-24
-- [x] https://www.clinicagessner.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-24
-- [x] https://www.clinicagessner.com/services/ginecologia  — cambiada 2026-12-24
-- [x] https://www.clinicagessner.com/blog/vitamina-b12-houston-beneficios-sintomas-inyecciones  — cambiada 2026-12-25
-- [x] https://www.clinicagessner.com/en/blog/vitamina-b12-houston-beneficios-sintomas-inyecciones  — cambiada 2026-12-25
-- [x] https://www.clinicagessner.com/en  — cambiada 2026-12-25 · rastreada 2026-12-22 · indexada · pedida 2026-12-11 · 3417 impr.
+- [ ] https://www.clinicagessner.com  — cambiada 2026-12-27 · rastreada 2026-12-23 · indexada · pedida 2026-12-25 · 7479 impr.
+- [ ] https://www.clinicagessner.com/en  — cambiada 2026-12-27 · rastreada 2026-12-22 · indexada · pedida 2026-12-26 · 3417 impr.
 
-## Tanda 109
+## Tanda 102
 
 - [ ] https://www.clinicagessner.com/services/electrocardiograma  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
 - [ ] https://www.clinicagessner.com/services/examen-dot  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
@@ -34,10 +28,10 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicagessner.com/services/infecciones-urinarias  — cambiada 2026-11-07 · desconocida · pedida 2026-12-08 · 0 impr.
 - [ ] https://www.clinicagessner.com/services/prueba-tuberculosis  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
 - [ ] https://www.clinicagessner.com/services/ultrasonido  — cambiada 2026-10-05 · desconocida · pedida 2026-12-06 · 0 impr.
+
+## Tanda 101
+
 - [ ] https://www.clinicagessner.com/en/services/electrocardiograma  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
-
-## Tanda 110
-
 - [ ] https://www.clinicagessner.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-10-05 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
 - [ ] https://www.clinicagessner.com/en/services/examen-dot  — cambiada 2026-10-05 · desconocida · pedida 2026-12-08 · 0 impr.
 - [ ] https://www.clinicagessner.com/en/services/examenes-inmigracion  — cambiada 2026-11-27 · desconocida · pedida 2026-12-08 · 0 impr.
@@ -380,3 +374,15 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicagessner.com/en/blog/antibiotico-para-la-gripe-cuando-sirve  — cambiada 2026-12-24
 - [x] https://www.clinicagessner.com/services/examen-fisico-escolar  — cambiada 2026-12-24
 - [x] https://www.clinicagessner.com/en/services/unas-encarnadas  — cambiada 2026-12-24
+
+## Tanda 99 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 26/12/2026  ✅ PEDIDA 26/12/2026
+
+- [x] https://www.clinicagessner.com/services/condiciones-cronicas  — cambiada 2026-12-24
+- [x] https://www.clinicagessner.com/en/services/condiciones-cronicas  — cambiada 2026-12-24
+- [x] https://www.clinicagessner.com/services/enfermedades-respiratorias  — cambiada 2026-12-24
+- [x] https://www.clinicagessner.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-24
+- [x] https://www.clinicagessner.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-24
+- [x] https://www.clinicagessner.com/services/ginecologia  — cambiada 2026-12-24
+- [x] https://www.clinicagessner.com/blog/vitamina-b12-houston-beneficios-sintomas-inyecciones  — cambiada 2026-12-25
+- [x] https://www.clinicagessner.com/en/blog/vitamina-b12-houston-beneficios-sintomas-inyecciones  — cambiada 2026-12-25
+- [x] https://www.clinicagessner.com/en  — cambiada 2026-12-25 · rastreada 2026-12-22 · indexada · pedida 2026-12-11 · 3417 impr.
