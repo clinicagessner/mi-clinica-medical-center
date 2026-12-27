@@ -43,7 +43,7 @@ export function Footer() {
   return (
     <footer className="bg-teal-dark text-white">
       <div className="container mx-auto px-4 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-[repeat(4,minmax(0,1fr))_17rem] gap-8">
           {/* Logo & Description */}
           <div className="space-y-4">
             <Link href={homeHref} className="group flex items-center gap-3">
@@ -149,7 +149,7 @@ export function Footer() {
                   rel="noopener noreferrer"
                   className="group inline-flex items-center gap-3 text-white/90 hover:text-white transition-all duration-300"
                 >
-                  <span className={`flex items-center justify-center size-10 rounded-full bg-white/15 ${hover} transition-all duration-300 group-hover:scale-110`} aria-hidden="true">
+                  <span className={`flex items-center justify-center size-10 shrink-0 rounded-full bg-white/15 ${hover} transition-all duration-300 group-hover:scale-110`} aria-hidden="true">
                     {icon}
                   </span>
                   <span className="group-hover:translate-x-1 transition-transform duration-300">{label}</span>
