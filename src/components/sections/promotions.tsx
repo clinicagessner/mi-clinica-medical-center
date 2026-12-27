@@ -88,8 +88,8 @@ export function Promotions() {
               </CarouselItem>
             ))}
           </CarouselContent>
-          <CarouselPrevious className="hidden md:flex" />
-          <CarouselNext className="hidden md:flex" />
+          <CarouselPrevious className="hidden md:flex left-2 xl:-left-12" />
+          <CarouselNext className="hidden md:flex right-2 xl:-right-12" />
         </Carousel>
 
         <p className="text-center text-sm text-muted-foreground mt-4 md:hidden">
