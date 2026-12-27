@@ -3,7 +3,7 @@ import Script from "next/script";
 import { notFound } from "next/navigation";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
-import { Inter, Poppins } from "next/font/google";
+import localFont from "next/font/local";
 import { locales, type Locale } from "@/i18n/config";
 import dynamic from "next/dynamic";
 import { Header } from "@/components/layout/header";
@@ -29,19 +29,43 @@ const CALLRAIL_SCRIPT =
   process.env.NEXT_PUBLIC_CALLRAIL_SCRIPT_URL ??
   "//cdn.callrail.com/companies/483686736/2d24d58dab6b24257f83/12/swap.js";
 
+// Fuentes alojadas en el repositorio (src/fonts, licencia SIL OFL): la compilación no
+// depende de Google Fonts. Son los archivos del subconjunto latino que servía Google;
+// next/font exige valores literales, por eso el rango Unicode se repite.
+
 // Fuente para títulos - Poppins: moderna, profesional, geométrica
-const poppins = Poppins({
-  subsets: ["latin"],
-  weight: ["600", "700"],
+const poppins = localFont({
+  src: [
+    { path: "../../fonts/poppins-latin-600.woff2", weight: "600", style: "normal" },
+    { path: "../../fonts/poppins-latin-700.woff2", weight: "700", style: "normal" },
+  ],
   variable: "--font-poppins",
   display: "swap",
+  preload: true,
+  declarations: [
+    {
+      prop: "unicode-range",
+      value:
+        "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+    },
+  ],
 });
 
 // Fuente para cuerpo - Inter: legible, limpia, excelente para texto largo
-const inter = Inter({
-  subsets: ["latin"],
+const inter = localFont({
+  src: "../../fonts/inter-latin-variable.woff2",
+  weight: "100 900",
+  style: "normal",
   variable: "--font-inter",
   display: "swap",
+  preload: true,
+  declarations: [
+    {
+      prop: "unicode-range",
+      value:
+        "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+    },
+  ],
 });
 
 type Props = {
