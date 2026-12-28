@@ -13,10 +13,10 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 5 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-09).
 <!-- /tandas:auto -->
 
-## Tanda 100  📨 ENVIADA 27/12/2026
+## Tanda 100  📨 ENVIADA 27/12/2026  ✅ PEDIDA 27/12/2026
 
-- [ ] https://www.clinicagessner.com  — cambiada 2026-12-27 · rastreada 2026-12-23 · indexada · pedida 2026-12-25 · 7479 impr.
-- [ ] https://www.clinicagessner.com/en  — cambiada 2026-12-27 · rastreada 2026-12-22 · indexada · pedida 2026-12-26 · 3417 impr.
+- [x] https://www.clinicagessner.com  — cambiada 2026-12-27 · rastreada 2026-12-23 · indexada · pedida 2026-12-25 · 7479 impr.
+- [x] https://www.clinicagessner.com/en  — cambiada 2026-12-27 · rastreada 2026-12-22 · indexada · pedida 2026-12-26 · 3417 impr.
 
 ## Tanda 102
 
