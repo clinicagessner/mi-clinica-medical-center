@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { useForm } from "react-hook-form";
+import { useForm, Controller } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { motion, useReducedMotion } from "framer-motion";
 import { useTranslations } from "next-intl";
@@ -37,7 +37,7 @@ export function ContactForm() {
   const {
     register,
     handleSubmit,
-    setValue,
+    control,
     reset,
     setError,
     formState: { errors },
@@ -163,23 +163,31 @@ export function ContactForm() {
             <Label htmlFor="servicio" className="text-foreground font-medium">
               {t("serviceLabel")} *
             </Label>
-            <Select onValueChange={(value) => setValue("servicio", value)}>
-              <SelectTrigger
-                id="servicio"
-                className="h-12 bg-gray-50 border-gray-200 focus:border-primary focus:ring-primary"
-                aria-invalid={!!errors.servicio}
-                aria-describedby={errors.servicio ? "servicio-error" : undefined}
-              >
-                <SelectValue placeholder={t("servicePlaceholder")} />
-              </SelectTrigger>
-              <SelectContent>
-                {serviceOptions.map((id) => (
-                  <SelectItem key={id} value={id}>
-                    {t(`services.${id}`)}
-                  </SelectItem>
-                ))}
-              </SelectContent>
-            </Select>
+            {/* Controlado por el formulario: sin `value`, reset() vaciaba el dato
+                pero el desplegable seguía mostrando el servicio ya enviado. */}
+            <Controller
+              control={control}
+              name="servicio"
+              render={({ field }) => (
+                <Select value={field.value} onValueChange={field.onChange}>
+                  <SelectTrigger
+                    id="servicio"
+                    className="h-12 bg-gray-50 border-gray-200 focus:border-primary focus:ring-primary"
+                    aria-invalid={!!errors.servicio}
+                    aria-describedby={errors.servicio ? "servicio-error" : undefined}
+                  >
+                    <SelectValue placeholder={t("servicePlaceholder")} />
+                  </SelectTrigger>
+                  <SelectContent>
+                    {serviceOptions.map((id) => (
+                      <SelectItem key={id} value={id}>
+                        {t(`services.${id}`)}
+                      </SelectItem>
+                    ))}
+                  </SelectContent>
+                </Select>
+              )}
+            />
             {errors.servicio && (
               <p id="servicio-error" role="alert" className="text-sm text-destructive">
                 {errorText(errors.servicio.message)}
