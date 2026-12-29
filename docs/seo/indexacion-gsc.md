@@ -13,6 +13,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 7 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
+## Tanda 103 — cambios del 2026-12-29 (post del blog semanal)  📨 ENVIADA 29/12/2026
+
+- [ ] https://www.clinicagessner.com/blog/sinusitis-despues-del-resfriado-viral-o-bacteriana  — cambiada 2026-12-29
+- [ ] https://www.clinicagessner.com/en/blog/sinusitis-despues-del-resfriado-viral-o-bacteriana  — cambiada 2026-12-29
+
 ## Tanda 101
 
 - [ ] https://www.clinicagessner.com/services/examen-alcohol-drogas  — cambiada 2026-10-05 · rastreada 2026-08-20 · rastreada sin indexar · pedida 2026-10-06 · 17 impr.
