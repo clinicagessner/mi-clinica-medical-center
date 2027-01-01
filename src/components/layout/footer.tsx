@@ -145,14 +145,14 @@ export function Footer({ currentYear }: FooterProps) {
           {/* Social & SEO Text */}
           <div className="space-y-4">
             <h3 className="text-lg font-bold">{t("footer.followUsTitle")}</h3>
-            <div className="flex flex-col gap-3">
+            <div className="flex flex-col gap-2">
               {SOCIAL_ITEMS.map(({ href, label, hover, icon }) => (
                 <a
                   key={href}
                   href={href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group inline-flex items-center gap-3 text-white/90 hover:text-white transition-all duration-300"
+                  className="group inline-flex min-h-11 items-center gap-3 text-white/90 hover:text-white transition-all duration-300"
                 >
                   <span className={`flex items-center justify-center size-10 shrink-0 rounded-full bg-white/15 ${hover} transition-all duration-300 group-hover:scale-110`} aria-hidden="true">
                     {icon}
@@ -166,7 +166,7 @@ export function Footer({ currentYear }: FooterProps) {
             <div className="flex gap-3 pt-2">
               <a
                 href={`tel:${CONTACT_INFO.phone.replace(/\D/g, "")}`}
-                className="group flex items-center justify-center gap-2 bg-primary hover:bg-primary/90 text-white font-medium px-4 py-2.5 rounded-full transition-all duration-300 hover:scale-105"
+                className="group flex min-h-11 items-center justify-center gap-2 bg-primary hover:bg-primary/90 text-white font-medium px-4 py-2.5 rounded-full transition-all duration-300 hover:scale-105"
                 aria-label={t("accessibility.callClinic")}
               >
                 <Phone className="size-5" weight="fill" />
@@ -176,7 +176,7 @@ export function Footer({ currentYear }: FooterProps) {
                 href={CONTACT_INFO.googleMapsUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group flex items-center justify-center gap-2 bg-white/15 hover:bg-white/25 text-white font-medium px-4 py-2.5 rounded-full transition-all duration-300 hover:scale-105"
+                className="group flex min-h-11 items-center justify-center gap-2 bg-white/15 hover:bg-white/25 text-white font-medium px-4 py-2.5 rounded-full transition-all duration-300 hover:scale-105"
                 aria-label={t("accessibility.viewLocation")}
               >
                 <MapPin className="size-5" weight="fill" />
