@@ -6,19 +6,19 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicagessner.com/`, cuenta **miclinicamedicalcenter@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-31; URL Inspection API, datos ANTIGUOS del 2026-12-28: antiguos (2026-12-28): --sin-fetch):** 74 de 100 URLs del sitemap indexadas · 26 sin indexar (9 descubierta sin indexar · 9 desconocida · 6 rastreada sin indexar · 2 sin datos).
+**Estado (actualizado 2027-01-01; URL Inspection API, datos ANTIGUOS del 2026-12-28: antiguos (2026-12-28): --sin-fetch):** 74 de 100 URLs del sitemap indexadas · 26 sin indexar (9 descubierta sin indexar · 9 desconocida · 6 rastreada sin indexar · 2 sin datos).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 17 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 9 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 106 — cambios del 2026-12-31 (LinkedIn en el pie y descripción en inglés: I-693 en pausa)
+## Tanda 106 — cambios del 2026-12-31 (LinkedIn en el pie y descripción en inglés: I-693 en pausa)  📨 ENVIADA 01/01/2027
 
 - [ ] https://www.clinicagessner.com/  — cambiada 2026-12-31
 - [ ] https://www.clinicagessner.com/en  — cambiada 2026-12-31
 
-## Tanda 104
+## Tanda 107
 
 - [ ] https://www.clinicagessner.com/services/examen-alcohol-drogas  — cambiada 2026-10-05 · rastreada 2026-08-20 · rastreada sin indexar · pedida 2026-10-06 · 17 impr.
 - [ ] https://www.clinicagessner.com/services/electrocardiograma  — cambiada 2026-10-05 · desconocida · pedida 2026-12-04 · 0 impr.
@@ -31,7 +31,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicagessner.com/services/ultrasonido  — cambiada 2026-10-05 · desconocida · pedida 2026-12-06 · 0 impr.
 - [ ] https://www.clinicagessner.com/en/services/drenaje-abscesos  — cambiada 2026-10-15 · rastreada 2026-08-20 · rastreada sin indexar · pedida 2026-10-16 · 13 impr.
 
-## Tanda 105
+## Tanda 108
 
 - [ ] https://www.clinicagessner.com/en/services/alergias  — cambiada 2026-10-05 · rastreada 2026-08-20 · rastreada sin indexar · pedida 2026-10-19 · 6 impr.
 - [ ] https://www.clinicagessner.com/en/services/suturas-heridas  — cambiada 2026-10-05 · rastreada 2026-08-20 · rastreada sin indexar · pedida 2026-10-20 · 6 impr.
