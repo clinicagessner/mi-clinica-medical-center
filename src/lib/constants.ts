@@ -50,6 +50,7 @@ export const SOCIAL_LINKS = {
   yelp: "https://www.yelp.com/biz/clinica-hispana-nueva-salud-gessner-houston-2",
   nextdoor: "https://nextdoor.com/page/mi-clinica-medical-center-houston-tx/",
   pinterest: "https://www.pinterest.com/clinicanuevasaludgessner/",
+  linkedin: "https://www.linkedin.com/company/clinica-hispana-nueva-salud-gessner/",
 } as const;
 
 // SERVICES - Servicios médicos de la clínica. Los textos (título visible,

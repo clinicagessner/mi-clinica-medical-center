@@ -181,6 +181,11 @@ export default async function LocaleLayout({ children, params }: Props) {
   // Get messages for the current locale
   const messages = await getMessages();
 
+  // Año del pie en hora de Houston; viaja como dato para que servidor y navegador coincidan.
+  const currentYear = Number(
+    new Intl.DateTimeFormat("en-US", { year: "numeric", timeZone: "America/Chicago" }).format(new Date())
+  );
+
   return (
     <html lang={locale} data-scroll-behavior="smooth" className={`${poppins.variable} ${inter.variable}`} suppressHydrationWarning>
       <head>
@@ -215,7 +220,7 @@ export default async function LocaleLayout({ children, params }: Props) {
         <NextIntlClientProvider messages={messages}>
           <Header />
           <main>{children}</main>
-          <Footer />
+          <Footer currentYear={currentYear} />
           <FloatingButtons />
           <ScrollToTop />
           <ConversionEvents />

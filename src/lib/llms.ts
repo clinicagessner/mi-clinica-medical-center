@@ -195,6 +195,7 @@ function footer(): string {
 - [X](${SOCIAL_LINKS.x})
 - [TikTok](${SOCIAL_LINKS.tiktok})
 - [Pinterest](${SOCIAL_LINKS.pinterest})
+- [LinkedIn](${SOCIAL_LINKS.linkedin})
 - [Yelp](${SOCIAL_LINKS.yelp})
 - [Nextdoor](${SOCIAL_LINKS.nextdoor})
 

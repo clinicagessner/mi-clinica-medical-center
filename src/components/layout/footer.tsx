@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useTranslations, useLocale } from "next-intl";
-import { Phone, MapPin, Clock, InstagramLogo, FacebookLogo, YoutubeLogo, XLogo, TiktokLogo, PinterestLogo, House } from "@phosphor-icons/react/dist/ssr";
+import { Phone, MapPin, Clock, InstagramLogo, FacebookLogo, YoutubeLogo, XLogo, TiktokLogo, PinterestLogo, LinkedinLogo, House } from "@phosphor-icons/react/dist/ssr";
 import { CONTACT_INFO, SITE_CONFIG, SOCIAL_LINKS, FOOTER_SERVICE_SLUGS } from "@/lib/constants";
 
 const YELP_PATH =
@@ -19,12 +19,17 @@ const SOCIAL_ITEMS = [
   { href: SOCIAL_LINKS.x, label: "@ClinicaGessner", hover: "group-hover:bg-black", icon: <XLogo className={ICON} weight="bold" /> },
   { href: SOCIAL_LINKS.tiktok, label: "@clinicahispananuevasalud", hover: "group-hover:bg-black", icon: <TiktokLogo className={ICON} weight="fill" /> },
   { href: SOCIAL_LINKS.pinterest, label: "clinicanuevasaludgessner", hover: "group-hover:bg-red-600", icon: <PinterestLogo className={ICON} weight="fill" /> },
+  { href: SOCIAL_LINKS.linkedin, label: "LinkedIn", hover: "group-hover:bg-blue-700", icon: <LinkedinLogo className={ICON} weight="fill" /> },
   { href: SOCIAL_LINKS.yelp, label: "Yelp", hover: "group-hover:bg-red-700", icon: <svg viewBox="0 0 24 24" fill="currentColor" className={ICON} aria-hidden="true"><path d={YELP_PATH} /></svg> },
   { href: SOCIAL_LINKS.nextdoor, label: "Nextdoor", hover: "group-hover:bg-green-600", icon: <House className={ICON} weight="fill" /> },
 ];
 
-export function Footer() {
-  const currentYear = new Date().getFullYear();
+type FooterProps = {
+  /** Año del copyright. Lo calcula el layout en el servidor: hacerlo aquí daba el error 418 en el cambio de año. */
+  currentYear: number;
+};
+
+export function Footer({ currentYear }: FooterProps) {
   const t = useTranslations();
   const locale = useLocale();
 
@@ -140,14 +145,14 @@ export function Footer() {
           {/* Social & SEO Text */}
           <div className="space-y-4">
             <h3 className="text-lg font-bold">{t("footer.followUsTitle")}</h3>
-            <div className="flex flex-col gap-3">
+            <div className="flex flex-col gap-2">
               {SOCIAL_ITEMS.map(({ href, label, hover, icon }) => (
                 <a
                   key={href}
                   href={href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group inline-flex items-center gap-3 text-white/90 hover:text-white transition-all duration-300"
+                  className="group inline-flex min-h-11 items-center gap-3 text-white/90 hover:text-white transition-all duration-300"
                 >
                   <span className={`flex items-center justify-center size-10 shrink-0 rounded-full bg-white/15 ${hover} transition-all duration-300 group-hover:scale-110`} aria-hidden="true">
                     {icon}
@@ -161,7 +166,7 @@ export function Footer() {
             <div className="flex gap-3 pt-2">
               <a
                 href={`tel:${CONTACT_INFO.phone.replace(/\D/g, "")}`}
-                className="group flex items-center justify-center gap-2 bg-primary hover:bg-primary/90 text-white font-medium px-4 py-2.5 rounded-full transition-all duration-300 hover:scale-105"
+                className="group flex min-h-11 items-center justify-center gap-2 bg-primary hover:bg-primary/90 text-white font-medium px-4 py-2.5 rounded-full transition-all duration-300 hover:scale-105"
                 aria-label={t("accessibility.callClinic")}
               >
                 <Phone className="size-5" weight="fill" />
@@ -171,7 +176,7 @@ export function Footer() {
                 href={CONTACT_INFO.googleMapsUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group flex items-center justify-center gap-2 bg-white/15 hover:bg-white/25 text-white font-medium px-4 py-2.5 rounded-full transition-all duration-300 hover:scale-105"
+                className="group flex min-h-11 items-center justify-center gap-2 bg-white/15 hover:bg-white/25 text-white font-medium px-4 py-2.5 rounded-full transition-all duration-300 hover:scale-105"
                 aria-label={t("accessibility.viewLocation")}
               >
                 <MapPin className="size-5" weight="fill" />
