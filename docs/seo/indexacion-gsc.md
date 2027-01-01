@@ -13,6 +13,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 9 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
+## Tanda 106 — cambios del 2026-12-31 (LinkedIn en el pie y descripción en inglés: I-693 en pausa)
+
+- [ ] https://www.clinicagessner.com/  — cambiada 2026-12-31
+- [ ] https://www.clinicagessner.com/en  — cambiada 2026-12-31
+
 ## Tanda 104
 
 - [ ] https://www.clinicagessner.com/services/examen-alcohol-drogas  — cambiada 2026-10-05 · rastreada 2026-08-20 · rastreada sin indexar · pedida 2026-10-06 · 17 impr.
