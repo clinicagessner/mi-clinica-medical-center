@@ -24,8 +24,12 @@ const SOCIAL_ITEMS = [
   { href: SOCIAL_LINKS.nextdoor, label: "Nextdoor", hover: "group-hover:bg-green-600", icon: <House className={ICON} weight="fill" /> },
 ];
 
-export function Footer() {
-  const currentYear = new Date().getFullYear();
+type FooterProps = {
+  /** Año del copyright. Lo calcula el layout en el servidor: hacerlo aquí daba el error 418 en el cambio de año. */
+  currentYear: number;
+};
+
+export function Footer({ currentYear }: FooterProps) {
   const t = useTranslations();
   const locale = useLocale();
 
